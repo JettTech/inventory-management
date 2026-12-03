@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +107,19 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      empty: 'No restock orders have been submitted yet. Use the Restocking tab to create one.',
+      status: 'Submitted',
+      orderNumber: 'Order Number',
+      submittedDate: 'Submitted',
+      items: 'Items',
+      totalCost: 'Total Cost',
+      leadTime: 'Lead Time',
+      expectedDelivery: 'Expected Delivery',
+      statusLabel: 'Status',
+      loadError: 'Failed to load submitted orders'
+    },
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -189,6 +203,41 @@ export default {
   },
 
   // Filters
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Choose a budget and review recommended purchases to replenish stock',
+    budget: 'Budget',
+    budgetSlider: 'Restocking budget',
+    totalCost: 'Total Cost',
+    remainingBudget: 'Remaining Budget',
+    itemsToOrder: 'Items to Order',
+    recommendations: 'Recommended Purchases',
+    empty: 'No items fit within the selected budget. Increase the budget to see recommendations.',
+    partial: 'Partial',
+    partialHint: 'Quantity reduced to fit the budget',
+    days: '{count} days',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    loadError: 'Failed to load recommendations',
+    orderError: 'Failed to place order',
+    confirmation: {
+      title: 'Order Submitted',
+      orderNumber: 'Order number',
+      expectedDelivery: 'Expected delivery',
+      viewOrders: 'View in Orders'
+    },
+    table: {
+      sku: 'SKU',
+      name: 'Name',
+      trend: 'Trend',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    }
+  },
+
   filters: {
     timePeriod: 'Time Period',
     location: 'Location',
